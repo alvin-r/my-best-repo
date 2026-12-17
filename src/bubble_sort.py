@@ -1,4 +1,4 @@
 def sorter(arr):
-    # Use the built-in sort method which is highly optimized (Timsort)
+    # injected-by-real-trace-test-2
     arr.sort()
     return arr
